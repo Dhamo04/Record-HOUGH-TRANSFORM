@@ -175,5 +175,5 @@ Thus, the lane detection pipeline is successfully implemented by completing the 
 
 ##  Developed By
 
-* **Name:** ____________________________
-* **Register No:** ______________________
+* **Name:** DHAMODHARAN S
+* **Register No:**  212225230049
